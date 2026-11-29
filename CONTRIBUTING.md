@@ -28,6 +28,8 @@ resources. The hosted platform source is not part of this repository.
 - Open an issue or discussion before a large change.
 - Keep each contribution focused on one problem.
 - Ask before adding a new client, integration, or directory.
+- The agent skill in `skills/geartrain/SKILL.md` is a published copy. Propose
+  skill changes through an issue or discussion so they can be made upstream.
 
 ## Example Contributions
 

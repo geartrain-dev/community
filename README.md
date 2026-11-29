@@ -17,7 +17,18 @@ Sign in through the browser and approve the scopes the agent requests.
 - [MCP documentation](https://docs.geartrain.dev/guide/mcp)
 - [GearTrain website](https://geartrain.dev)
 
-More examples, the agent skill, and client setup will be added over time.
+## Agent Skill
+
+The GearTrain skill teaches compatible agents how to create, run, and diagnose
+jobs. It is copied from the application repository; the published copy is
+canonical.
+
+- [Read the skill](skills/geartrain/SKILL.md)
+- [Skill catalog](https://docs.geartrain.dev/skills/index.json)
+- [Installation guide](https://docs.geartrain.dev/guide/mcp#install-the-geartrain-skill)
+
+Install it into the folder your agent reads, keeping the folder name
+`geartrain`.
 
 ## Community
 
