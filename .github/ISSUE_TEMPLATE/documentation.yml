@@ -1,0 +1,35 @@
+name: Documentation correction
+description: Report an error, broken link, or missing explanation.
+title: "[Docs]: "
+labels:
+  - documentation
+  - needs-triage
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page, file, or link
+      description: Link or name the page that needs a correction.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+      description: Describe the error, ambiguity, or missing information.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+      description: If you have a proposed wording or fix, include it here.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed secrets, tokens, and private data.
+          required: true
+        - label: I searched existing issues and discussions.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/geartrain-dev/community/discussions
+    about: Use Discussions for setup, usage, and workflow questions.
+  - name: Read the documentation
+    url: https://docs.geartrain.dev/guide/mcp
+    about: Check the MCP guide and documentation before opening an issue.
+  - name: Report a security vulnerability
+    url: https://github.com/geartrain-dev/community/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue.

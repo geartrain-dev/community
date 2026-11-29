@@ -19,6 +19,15 @@ Sign in through the browser and approve the scopes the agent requests.
 
 More examples, the agent skill, and client setup will be added over time.
 
+## Community
+
+- [Support](SUPPORT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Issues](https://github.com/geartrain-dev/community/issues)
+- [Discussions](https://github.com/geartrain-dev/community/discussions)
+
 ## License
 
 The examples, agent skill, and other repository content are licensed under

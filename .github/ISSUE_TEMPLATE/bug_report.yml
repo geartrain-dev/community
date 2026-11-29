@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible bug in an example, the skill, client setup, or documentation.
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, tokens, account IDs, or private logs.
+
+        For security vulnerabilities, use private vulnerability reporting in the Security tab.
+        For account-specific or billing problems, email support@geartrain.dev.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: What is the problem?
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Describe the actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Describe the expected result.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest set of steps that shows the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Example, file, or page
+      description: Link or name the example, skill file, client page, or documentation page.
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      description: Include the client name and version if the problem involves an agent connection.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or console output
+      description: Remove secrets, tokens, account IDs, and private data before pasting logs.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed secrets, tokens, account IDs, and private data.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+        - label: I searched existing issues and discussions.
+          required: true

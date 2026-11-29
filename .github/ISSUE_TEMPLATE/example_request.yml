@@ -1,0 +1,65 @@
+name: Example request
+description: Request a new workflow example, recipe, or agent prompt.
+title: "[Example]: "
+labels:
+  - examples
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the automation you want to see. Do not include secret values or private data.
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: What should the automation accomplish?
+    validations:
+      required: true
+  - type: dropdown
+    id: trigger
+    attributes:
+      label: Trigger
+      options:
+        - Schedule
+        - Webhook
+        - Manual run
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: systems
+    attributes:
+      label: Systems and APIs involved
+      description: List the services, APIs, files, or data sources involved.
+    validations:
+      required: true
+  - type: textarea
+    id: logic
+    attributes:
+      label: Rules and edge cases
+      description: Describe the conditions, transformations, state, and failure behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: secrets
+    attributes:
+      label: Secrets needed
+      description: List secret names only. Never include secret values.
+      placeholder: SLACK_WEBHOOK_URL
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      description: What should the example produce or change?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I did not include any secret values or private data.
+          required: true
+        - label: I searched existing examples and discussions.
+          required: true
