@@ -18,3 +18,11 @@ Sign in through the browser and approve the scopes the agent requests.
 - [GearTrain website](https://geartrain.dev)
 
 More examples, the agent skill, and client setup will be added over time.
+
+## License
+
+The examples, agent skill, and other repository content are licensed under
+the MIT License. See [LICENSE](LICENSE).
+
+This license does not cover the GearTrain hosted platform or its source code,
+which are not published in this repository.
