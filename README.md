@@ -30,6 +30,10 @@ canonical.
 Install it into the folder your agent reads, keeping the folder name
 `geartrain`.
 
+## Examples
+
+- [Create and test a new automation](examples/create-and-test.md)
+
 ## Community
 
 - [Support](SUPPORT.md)
