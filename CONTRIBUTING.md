@@ -30,10 +30,16 @@ resources. The hosted platform source is not part of this repository.
 - Ask before adding a new client, integration, or directory.
 - The agent skill in `skills/geartrain/SKILL.md` is a published copy. Propose
   skill changes through an issue or discussion so they can be made upstream.
+- `EXAMPLES.md` is generated from the docs site. Propose example changes
+  upstream through an issue or discussion; do not edit it directly.
 
-## Example Contributions
+## Proposing Examples
 
-An example should state:
+Open an issue or discussion to propose an example. If accepted, the canonical
+version is added to the docs site and appears in the generated `EXAMPLES.md`
+index.
+
+A proposal should state:
 
 - What the automation does.
 - How it starts: schedule, webhook, or manual run.

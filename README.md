@@ -32,7 +32,11 @@ Install it into the folder your agent reads, keeping the folder name
 
 ## Examples
 
-- [Create and test a new automation](examples/create-and-test.md)
+- [Agent workflows and script examples](EXAMPLES.md)
+- [Canonical examples in the docs](https://docs.geartrain.dev/examples)
+
+The docs site is the source of truth for example content. `EXAMPLES.md` is
+generated from the docs index.
 
 ## Community
 
